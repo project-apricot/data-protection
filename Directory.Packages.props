@@ -4,8 +4,8 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="ApricotFramework.DataOps.Abstractions" Version="0.1.1" />
-    <PackageVersion Include="ApricotFramework.DataOps.AspNetCore" Version="0.1.1" />
+    <PackageVersion Include="ApricotFramework.DataOps.Abstractions" Version="0.1.2" />
+    <PackageVersion Include="ApricotFramework.DataOps.AspNetCore" Version="0.1.2" />
   </ItemGroup>
   <ItemGroup>
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
